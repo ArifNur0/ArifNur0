@@ -1,0 +1,16 @@
+{
+    "nama": "Budi Santoso",
+    "umur": 21,
+    "jurusan": "Informatika",
+    "hobi": [
+        "Membaca",
+        "Coding",
+        "Futsal",
+        "Berwisata"
+    ],
+    "aktif": true,
+    "alamat": {
+        "jalan": "Jl. Merdeka No. 10",
+        "kota": "Jakarta"
+    }
+}
